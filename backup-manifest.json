@@ -5,7 +5,10 @@
                      "memory/main.sqlite",
                      "logs/**/*",
                      "devices/**/*",
-                     "qqbot/**/*"
+                     "qqbot/**/*",
+                     "agents/main/agent/auth-profiles.json",
+                     "agents/main/agent/auth-state.json",
+                     "agents/main/sessions/**/*"
                  ],
     "included":  [
                      "workspace/**/*",
@@ -14,12 +17,12 @@
                      "update-check.json",
                      "flows/**/*",
                      "tasks/**/*",
-                     "agents/**/*",
+                     "agents/main/agent/models.json",
                      "canvas/**/*",
                      "telegram/**/*"
                  ],
     "sourceRoot":  "C:\\Users\\PC\\.openclaw",
-    "generatedAt":  "2026-04-10T17:37:20",
+    "generatedAt":  "2026-04-10T17:37:36",
     "notes":  [
                   "Secrets are sanitized in backup copies only.",
                   "Some runtime auth/cached files are intentionally excluded."
