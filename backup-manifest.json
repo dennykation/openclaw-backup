@@ -22,7 +22,7 @@
                      "telegram/**/*"
                  ],
     "sourceRoot":  "C:\\Users\\PC\\.openclaw",
-    "generatedAt":  "2026-04-10T17:37:36",
+    "generatedAt":  "2026-04-10T18:36:54",
     "notes":  [
                   "Secrets are sanitized in backup copies only.",
                   "Some runtime auth/cached files are intentionally excluded."
