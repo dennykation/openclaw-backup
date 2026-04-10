@@ -1,0 +1,28 @@
+﻿{
+    "excluded":  [
+                     "credentials/**/*",
+                     "identity/**/*",
+                     "memory/main.sqlite",
+                     "logs/**/*",
+                     "devices/**/*",
+                     "qqbot/**/*"
+                 ],
+    "included":  [
+                     "workspace/**/*",
+                     "openclaw.json",
+                     "gateway.cmd",
+                     "update-check.json",
+                     "flows/**/*",
+                     "tasks/**/*",
+                     "agents/**/*",
+                     "canvas/**/*",
+                     "telegram/**/*"
+                 ],
+    "sourceRoot":  "C:\\Users\\PC\\.openclaw",
+    "generatedAt":  "2026-04-10T17:37:20",
+    "notes":  [
+                  "Secrets are sanitized in backup copies only.",
+                  "Some runtime auth/cached files are intentionally excluded."
+              ]
+}
+
